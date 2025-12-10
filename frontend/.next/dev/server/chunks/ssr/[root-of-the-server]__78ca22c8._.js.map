@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 22, "column": 0}, "map": {"version":3,"sources":["file:///home/marco/Coder/Cursos/MiduDev/next16-strapi/frontend/app/%28auth%29/signin/page.tsx"],"sourcesContent":["import React from 'react'\n\nexport default function SignInRoute() {\n  return (\n    <div>SignInRoute</div>\n  )\n}\n"],"names":[],"mappings":";;;;;;AAEe,SAAS;IACtB,qBACE,+YAAC;kBAAI;;;;;;AAET"}}]
+}

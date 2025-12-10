@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///home/marco/Coder/Cursos/MiduDev/next16-strapi/frontend/app/%28auth%29/layout.tsx"],"sourcesContent":["export default function AuthLayout({\n  children,\n}: {\n  readonly children: React.ReactNode;\n}) {\n  return (\n    <div className=\"flex flex-col items-center justify-center min-h-screen bg-gray-100 dark:bg-gray-900\">\n      {children}\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS,WAAW,EACjC,QAAQ,EAGT;IACC,qBACE,+YAAC;QAAI,WAAU;kBACZ;;;;;;AAGP"}}]
+}

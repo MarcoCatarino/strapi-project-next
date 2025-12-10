@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 21, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 25, "column": 0}, "map": {"version":3,"sources":["file:///home/marco/Coder/Cursos/MiduDev/next16-strapi/frontend/app/%28auth%29/signup/page.tsx"],"sourcesContent":["import SignupForm from \"@/components/sign-up-form\";\nimport React from \"react\";\n\nexport default function SignUpRoute() {\n  return <SignupForm />;\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAGe,SAAS;IACtB,qBAAO,+YAAC,4IAAU;;;;;AACpB"}}]
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 40, "column": 0}, "map": {"version":3,"sources":["file:///home/marco/Coder/Cursos/MiduDev/next16-strapi/frontend/proxy.ts"],"sourcesContent":["import { NextRequest, type NextRequest } from \"next/server\";\n\nconst protectedRoutes = [\"/dashboard\"];\n\nfunction checkIsProtectedRoute(path: string) {\n  return protectedRoutes.includes(path);\n}\n\nexport async function proxy(request: NextRequest) {\n  const currentPath = request.nextUrl.pathname;\n\n  const isProtectedRoute = checkIsProtectedRoute(currentPath);\n\n  if (!isProtectedRoute) return NextR.next();\n}\n"],"names":[],"mappings":";;;;AAEA,MAAM,kBAAkB;IAAC;CAAa;AAEtC,SAAS,sBAAsB,IAAY;IACzC,OAAO,gBAAgB,QAAQ,CAAC;AAClC;AAEO,eAAe,MAAM,OAAoB;IAC9C,MAAM,cAAc,QAAQ,OAAO,CAAC,QAAQ;IAE5C,MAAM,mBAAmB,sBAAsB;IAE/C,IAAI,CAAC,kBAAkB,OAAO,MAAM,IAAI;AAC1C"}}]
+}
